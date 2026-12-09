@@ -140,7 +140,7 @@
 .mlinks a {
     color: #fbfafa;
     text-decoration: none;
-    font-size: 1.15rem;
+    font-size: 1.55rem;
     line-height: 1;
     transition: transform 0.2s ease, opacity 0.2s ease;
 }
@@ -213,14 +213,16 @@
 .tech-icons {
     display: flex;
     gap: 0.45rem;
-    font-size: 1.7rem;
+    font-size: 2rem;
     color: #333;
+    font-weight: 600;
+
 }
 
-.tech-icons i:nth-child(1) { color: #03fb24; }
-.tech-icons i:nth-child(2) { color: #0512f9; }
-.tech-icons i:nth-child(3) { color: #510d0d; }
-.tech-icons i:nth-child(4) { color: #0af82a; }
+.tech-icons i:nth-child(1) { color: #FF4500; }
+.tech-icons i:nth-child(2) { color: #FF4500; }
+.tech-icons i:nth-child(3) { color:#FF4500; }
+.tech-icons i:nth-child(4) { color: #FF4500; }
 
 .hero-tag {
     font-size: 1.35rem;
