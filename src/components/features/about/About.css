@@ -82,9 +82,10 @@
 
 .about_para {
   margin: 0 0 1.1rem;
-  font-size: 0.8rem;
+  font-size: 0.9rem;
   line-height: 1.95;
   color: #6b6f78;
+    font-family: "Stack Sans Notch", sans-serif;
 }
 
 /* Drop cap on the first paragraph */
@@ -99,7 +100,7 @@
   margin: 0.08em 0.12em 0 0;
   font-family: "Playfair Display", serif;
   font-weight: 800;
-  font-size: 3.6em;
+  font-size: 4.6em;
   line-height: 0.82;
   color: #0c0d12;
 }
@@ -118,8 +119,8 @@
 
 .about_link:hover,
 .about_link:focus-visible {
-  color: #4169e1;
-  border-color: #4169e1;
+  color: #FF4500;
+  border-color: #000000;
 }
 
 .about_link:focus-visible {

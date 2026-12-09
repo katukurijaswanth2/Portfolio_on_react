@@ -44,7 +44,7 @@ export const About = () => {
           <hr className="about_rule about_rule--short" />
 
           <a className="about_link" href="/about">
-            Read more about me
+            Read more About-Me
           </a>
         </div>
       </div>
