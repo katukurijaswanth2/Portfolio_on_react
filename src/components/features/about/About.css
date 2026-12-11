@@ -85,7 +85,7 @@
   font-size: 0.9rem;
   line-height: 1.95;
   color: #6b6f78;
-    font-family: "Stack Sans Notch", sans-serif;
+  font-family: "Stack Sans Notch", sans-serif;
 }
 
 /* Drop cap on the first paragraph */
@@ -105,27 +105,128 @@
   color: #0c0d12;
 }
 
-/* ----- Link to the About page ----- */
+/* ----- Link to the About page (animated button) ----- */
 .about_link {
-  display: inline-block;
-  padding-bottom: 2px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #0c0d12;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 2.8em;
+  padding: 0.35em 3.3em 0.35em 1.2em;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #fff;
   text-decoration: none;
-  border-bottom: 1px solid #0c0d12;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  background: #0c0d12;
+  border: none;
+  border-radius: 0.9em;
+  box-shadow: inset 0 0 1.6em -0.6em #3a3d4a;
+  cursor: pointer;
+
+  /* dance */
+  animation: aboutDance 2.6s ease-in-out 1s infinite;
+  transform-origin: center bottom;
 }
 
-.about_link:hover,
-.about_link:focus-visible {
+.about_link_icon {
+  position: absolute;
+  right: 0.3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.2em;
+  width: 2.2em;
+  background: #fff;
+  color: #0c0d12;
+  border-radius: 0.7em;
+  box-shadow: 0.1em 0.1em 0.6em 0.2em rgba(0, 0, 0, 0.35);
+  transition: all 0.3s;
+}
+
+.about_link_icon svg {
+  width: 1.1em;
+  transition: transform 0.3s;
+  animation: aboutArrow 2.6s ease-in-out 1s infinite;
+}
+
+/* Pulse ring around the button */
+.about_link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 0 0 0 rgba(255, 69, 0, 0.55);
+  animation: aboutPulse 2.6s ease-out 1s infinite;
+  pointer-events: none;
+}
+
+/* Hover / focus: icon expands over the button */
+.about_link:hover .about_link_icon,
+.about_link:focus-visible .about_link_icon {
+  width: calc(100% - 0.6em);
   color: #FF4500;
-  border-color: #000000;
+}
+
+.about_link:hover .about_link_icon svg,
+.about_link:focus-visible .about_link_icon svg {
+  transform: translateX(0.1em);
+}
+
+.about_link:active .about_link_icon {
+  transform: scale(0.95);
 }
 
 .about_link:focus-visible {
   outline: 2px solid #4169e1;
   outline-offset: 4px;
+}
+
+/* Stop dancing while the user interacts, so the hover effect stays clean */
+.about_link:hover,
+.about_link:focus-visible,
+.about_link:active {
+  animation: none;
+}
+
+.about_link:hover::after,
+.about_link:focus-visible::after,
+.about_link:hover .about_link_icon svg,
+.about_link:focus-visible .about_link_icon svg {
+  animation: none;
+}
+
+/* ----- Dance keyframes ----- */
+@keyframes aboutDance {
+  0%   { transform: translateY(0) rotate(0) scale(1); }
+  8%   { transform: translateY(-10px) rotate(-4deg) scale(1.05); }
+  16%  { transform: translateY(0) rotate(4deg) scale(1); }
+  24%  { transform: translateY(-8px) rotate(-3deg) scale(1.04); }
+  32%  { transform: translateY(0) rotate(3deg) scale(1); }
+  40%  { transform: translateY(-4px) rotate(-1.5deg) scale(1.02); }
+  48%  { transform: translateY(0) rotate(0) scale(1); }
+  100% { transform: translateY(0) rotate(0) scale(1); }
+}
+
+@keyframes aboutPulse {
+  0%   { box-shadow: 0 0 0 0 rgba(255, 69, 0, 0.55); }
+  45%  { box-shadow: 0 0 0 14px rgba(255, 69, 0, 0); }
+  100% { box-shadow: 0 0 0 14px rgba(255, 69, 0, 0); }
+}
+
+@keyframes aboutArrow {
+  0%, 48%, 100% { transform: translateX(0); }
+  12%, 28%      { transform: translateX(4px); }
+  20%, 36%      { transform: translateX(0); }
+}
+
+/* Respect users who turn off motion */
+@media (prefers-reduced-motion: reduce) {
+  .about_link,
+  .about_link::after,
+  .about_link_icon svg {
+    animation: none;
+  }
 }
 
 /* ===== TABLET ===== */

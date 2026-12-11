@@ -1,5 +1,7 @@
 import "./About.css";
 import AboutMe from "../../../assets/AboutMe.webp";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faArrowRight } from "@fortawesome/free-solid-svg-icons";
 
 export const About = () => {
   return (
@@ -43,9 +45,12 @@ export const About = () => {
 
           <hr className="about_rule about_rule--short" />
 
-          <a className="about_link" href="/about">
-            Read more About-Me
-          </a>
+        <a className="about_link" href="/about">
+  Read more About-Me
+  <span className="about_link_icon" aria-hidden="true">
+    <FontAwesomeIcon icon={faArrowRight} />
+  </span>
+</a>
         </div>
       </div>
     </section>
