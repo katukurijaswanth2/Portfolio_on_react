@@ -1,5 +1,6 @@
 import { useRef } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faChevronLeft, faChevronRight } from "@fortawesome/free-solid-svg-icons";
 import AboutMe from "../../../assets/hero-m.png"
 import katukuriXpress from "../../../assets/KatukuriXpress.png"
 import foodieGo from "../../../assets/foodieGo.jpg"
@@ -124,21 +125,21 @@ export const ProjectsList = ({ role = "FrontEnd" }) => {
     <div className="blackbackground">
     <div className="projects-wrapper">
       <div className="button_chevron">
-        <button
-          className="scroll-btn"
-          onClick={() => scroll("left")}
-          aria-label="Scroll left"
-        >
-          <ChevronLeft size={20} />
-        </button>
+     <button
+  className="scroll-btn"
+  onClick={() => scroll("left")}
+  aria-label="Scroll left"
+>
+  <FontAwesomeIcon icon={faChevronLeft} />
+</button>
 
-        <button
-          className="scroll-btn"
-          onClick={() => scroll("right")}
-          aria-label="Scroll right"
-        >
-          <ChevronRight size={20} />
-        </button>
+<button
+  className="scroll-btn"
+  onClick={() => scroll("right")}
+  aria-label="Scroll right"
+>
+  <FontAwesomeIcon icon={faChevronRight} />
+</button>
       </div>
 
       <div className="project-lists" ref={scrollRef}>
