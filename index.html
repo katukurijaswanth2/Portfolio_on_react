@@ -1,98 +1,83 @@
+
 <!doctype html>
 <html lang="en">
- <head>
-  <!-- ═══════════════════════════════════════════
-       CHARSET & VIEWPORT
-  ═══════════════════════════════════════════ -->
+<head>
+  <!-- CHARSET & VIEWPORT -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- ═══════════════════════════════════════════
-       PRIMARY SEO META TAGS
-  ═══════════════════════════════════════════ -->
+  <!-- PRIMARY SEO META TAGS -->
   <title>Jaswanth Katukuri | Portfolio</title>
   <meta name="description" content="Portfolio of Jaswanth Katukuri — showcasing projects, skills, and professional experience." />
-  <meta name="keywords" content="Jaswanth Katukuri, Portfolio, Developer, Designer, Projects" />
+  <meta name="keywords" content="Jaswanth Katukuri, Portfolio, Full Stack Java Developer, Java, Spring Boot, React, Projects" />
   <meta name="author" content="Jaswanth Katukuri" />
   <meta name="robots" content="index, follow" />
 
-  <!-- ═══════════════════════════════════════════
-       OPEN GRAPH (Social Share — Facebook, LinkedIn, WhatsApp)
-  ═══════════════════════════════════════════ -->
+  <!-- OPEN GRAPH: FACEBOOK, LINKEDIN, WHATSAPP -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Jaswanth Katukuri | Portfolio" />
   <meta property="og:description" content="Portfolio of Jaswanth Katukuri — showcasing projects, skills, and professional experience." />
-  <meta property="og:image" content="https://jaswanthkatukuri4.vercel.app/hero-m.webp" />
+  <meta property="og:image" content="https://jaswanthkatukuri4.vercel.app/large-hero.webp" />
+  <meta property="og:image:secure_url" content="https://jaswanthkatukuri4.vercel.app/large-hero.webp" />
+  <meta property="og:image:type" content="image/webp" />
+  <meta property="og:image:alt" content="Jaswanth Katukuri Portfolio Preview" />
   <meta property="og:url" content="https://jaswanthkatukuri4.vercel.app/" />
   <meta property="og:site_name" content="Jaswanth Katukuri" />
 
-  <!-- ═══════════════════════════════════════════
-       TWITTER CARD (Social Share — Twitter/X)
-  ═══════════════════════════════════════════ -->
+  <!-- TWITTER / X CARD -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kjaswanth_2" />
   <meta name="twitter:creator" content="@kjaswanth_2" />
   <meta name="twitter:title" content="Jaswanth Katukuri | Portfolio" />
-  <meta name="twitter:description" content="Portfolio of Jaswanth Katukuri — showcasing projects, skills, and professional experience." />
-  <meta name="twitter:image" content="https://jaswanthkatukuri4.vercel.app/hero-m.webp" />
+  <meta name="twitter:description" content="Full Stack Java Developer | Projects, Skills & Professional Experience." />
+  <meta name="twitter:image" content="https://jaswanthkatukuri4.vercel.app/large-hero.webp" />
+  <meta name="twitter:image:alt" content="Jaswanth Katukuri Portfolio Preview" />
 
-  <!-- ═══════════════════════════════════════════
-       FAVICON & THEME
-  ═══════════════════════════════════════════ -->
-  <link rel="icon" type="image/svg+xml" href="./src/assets/favicon.svg" />
-  <link rel="apple-touch-icon" href="./src/assets/favicon.svg" />
+  <!-- FAVICON & THEME -->
+  <link rel="icon" type="image/svg+xml" href="/src/assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="/src/assets/favicon.svg" />
   <meta name="theme-color" content="#5c61fb" />
 
-  <!-- ═══════════════════════════════════════════
-       CANONICAL URL
-  ═══════════════════════════════════════════ -->
+  <!-- CANONICAL URL -->
   <link rel="canonical" href="https://jaswanthkatukuri4.vercel.app/" />
 
-  <!-- ═══════════════════════════════════════════
-       PERFORMANCE: Preconnect & DNS Prefetch
-  ═══════════════════════════════════════════ -->
+  <!-- PERFORMANCE: PRECONNECT & DNS PREFETCH -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com" />
 
-  <!-- ═══════════════════════════════════════════
-       GOOGLE FONTS — All merged into ONE request
-       Weights preserved exactly as original:
-       · Birthstone (default)
-       · Cormorant SC 400;600
-       · Fleur De Leah (default)
-       · Lavishly Yours (default)
-       · Trade Winds (default)
-       · Meie Script (default)
-       · Lugrasimo (default)
-       · Allison (default)
-       · Syne 800
-       · DM Sans 300;400;500
-       · Playfair Display ital+regular 400..900
-       · Gelasio ital+regular 400..700
-       · Alex Brush (default)
-  ═══════════════════════════════════════════ -->
+  <!-- GOOGLE FONTS -->
   <link
     href="https://fonts.googleapis.com/css2?family=Birthstone&family=Cormorant+SC:wght@400;600&family=Fleur+De+Leah&family=Lavishly+Yours&family=Trade+Winds&family=Meie+Script&family=Lugrasimo&family=Allison&family=Syne:wght@800&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Alex+Brush&display=swap"
     rel="stylesheet"
   />
-  <link href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap" rel="stylesheet">
-  <link
-  rel="preconnect"
-  href="https://fonts.gstatic.com"
-  crossorigin
->
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter&family=Italiana&family=Noto+Serif&family=Pinyon+Script&family=Syne:wght@800&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
-<link
-  href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;700;900&display=swap"
-  rel="stylesheet"
->
-<link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap" rel="stylesheet">
 
-  <!-- ═══════════════════════════════════════════
-       FONT AWESOME ICONS
-  ═══════════════════════════════════════════ -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wght@800&family=Inter&family=Italiana&family=Noto+Serif&family=Pinyon+Script&family=Syne:wght@800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Space+Grotesk:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@400;700;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- FONT AWESOME ICONS -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
@@ -101,16 +86,14 @@
     referrerpolicy="no-referrer"
   />
 
-  <!-- ═══════════════════════════════════════════
-       STRUCTURED DATA — JSON-LD (Google Rich Results)
-  ═══════════════════════════════════════════ -->
+  <!-- STRUCTURED DATA: JSON-LD -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Jaswanth Katukuri",
     "url": "https://jaswanthkatukuri4.vercel.app/",
-    "image": "https://jaswanthkatukuri4.vercel.app/hero-m.webp",
+    "image": "https://jaswanthkatukuri4.vercel.app/large-hero.webp",
     "sameAs": [
       "https://www.linkedin.com/in/jaswanth-katukuri-a00a87307/",
       "https://github.com/katukurijaswanth2",
@@ -118,24 +101,17 @@
       "https://www.instagram.com/jashuuuu.4/",
       "https://medium.com/@katukurijaswanth2"
     ],
-    "jobTitle": "Developer",
-    "description": "Portfolio of Jaswanth Katukuri — showcasing projects, skills, and professional experience."
+    "jobTitle": "Full Stack Java Developer",
+    "description": "Full Stack Java Developer portfolio showcasing projects, technical skills, and professional experience."
   }
   </script>
 
-  <!-- ═══════════════════════════════════════════
-       NOTE: Zalando Sans Expanded is not on Google
-       Fonts public API — load via @font-face in CSS
-       if you have the self-hosted font files.
-  ═══════════════════════════════════════════ -->
-
 </head>
-  <body>
-    <div id="root"></div>
-        <!-- <audio id="clickSound" src="./sounds/frog soung.mp3" preload="auto"></audio> -->
-    <!-- <audio id="hoverSound" src="./sounds/hover.mp3" preload="auto"></audio> -->
-    <script type="module" src="/src/main.jsx"></script>
-    <!-- <script src="./src/components/sounds/click.js"></script> -->
-    <!-- <script src="./src/components/sounds/hover.js"></script> -->
-  </body>
+
+<body>
+  <div id="root"></div>
+
+  <!-- APPLICATION ENTRY POINT -->
+  <script type="module" src="/src/main.jsx"></script>
+</body>
 </html>
