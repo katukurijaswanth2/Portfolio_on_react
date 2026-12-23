@@ -6,9 +6,9 @@ import heroImg from "./assets/large-hero.webp";
 import SocialLinks from "./components/features/contact/SocialLinks";
 import { MobileHero } from "./components/features/hero/MobileHero";
 import WaterRipple from "./WaterRipple";
-
+import { Link } from "react-router-dom";
 const NAV_LINKS = [
-  { label: "About", href: "#about_section" },
+  { label: "About", href: "/about" },
   { label: "Education", href: "#growth_section" },
   { label: "Skills", href: "#skills-section" },
   { label: "Services", href: "#service" },
@@ -55,7 +55,7 @@ export const Hero = () => {
                 aria-controls="jk-nav-menu"
                 onClick={() => setOpen((v) => !v)}
               >
-                <span className="jk-nav_menu_label">{open ? "CLOSE" : "MENU"}</span>
+                <span className="jk-nav_menu_label">{open ? "" : ""}</span>
                 <FontAwesomeIcon
                   icon={open ? faXmark : faBars}
                   className="jk-nav_menu_icon"
@@ -64,7 +64,7 @@ export const Hero = () => {
 
               {/* CENTER: logo */}
               <a href="#" className="jk-nav_logo" onClick={close}>
-                JASKU
+                JASH
               </a>
 
               {/* RIGHT: contact */}
@@ -84,10 +84,17 @@ export const Hero = () => {
               <ul>
                 {NAV_LINKS.map((l) => (
                   <li key={l.href}>
-                    <a href={l.href} onClick={close}>
-                      <span>{l.label}</span>
-                      <FontAwesomeIcon icon={faArrowRight} />
-                    </a>
+                   {l.href.startsWith("/") ? (
+  <Link to={l.href} onClick={close}>
+    <span>{l.label}</span>
+    <FontAwesomeIcon icon={faArrowRight} />
+  </Link>
+) : (
+  <a href={l.href} onClick={close}>
+    <span>{l.label}</span>
+    <FontAwesomeIcon icon={faArrowRight} />
+  </a>
+)}
                   </li>
                 ))}
               </ul>

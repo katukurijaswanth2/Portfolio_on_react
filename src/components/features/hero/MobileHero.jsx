@@ -2,7 +2,7 @@ import "./MobileHero.css";
 import { MobileMenuHandler } from "../../../javaScript_files/MobileMenuHandler";
 import resume from "../../../assets/JaswanthKatukuri_Resume.pdf";
 import imageofmine from "../../../assets/hero-m.webp"
-
+import { Link } from "react-router-dom";
 // 👉 Replace this with your own image, e.g.
 // import heroImage from "../../../assets/hero-m.webp";
 
@@ -29,7 +29,9 @@ export const MobileHero = () => {
                     <div className="contact-parent">
                         <ul className="contactm">
                             <li><i className="fa-solid fa-x"></i></li>
-                            <li><a href="#about_section">About me</a></li>
+                            <li>
+                                  <Link to="/about">About me</Link>
+                               </li>
                             <li><a href="#growth_section">Education</a></li>
                             <li><a href="#skills-section">Skills</a></li>
                             <li><a href="#service">Services</a></li>
