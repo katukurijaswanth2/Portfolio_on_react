@@ -6,7 +6,7 @@ import App from './App.jsx'
 
 import { BrowserRouter } from 'react-router-dom'
 import SoundEffects from './components/sounds/Usesoundeffects.jsx'
-import { GitHub } from './components/common/profiles/GitHub.jsx'
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
