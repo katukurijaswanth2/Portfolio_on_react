@@ -59,10 +59,11 @@
 @container (max-width: 800px) {
   .ab-mag { padding-left: 20px; padding-right: 20px; }
   .ab-masthead { margin-right: 0; }
-  .ab-spread { grid-template-columns: 1fr; }
+  .ab-spread { grid-template-columns: minmax(0, 1fr); } /* lets the column shrink */
+  .ab-content { min-width: 0; }
   .ab-frame { aspect-ratio: 4 / 5; min-height: 0; }
-  .ab-name { font-size: 13cqw; }
-  .ab-skills div { grid-template-columns: 1fr; gap: 2px; }
+  .ab-name { font-size: 11cqw; letter-spacing: -0.03em; } /* smaller, scales with width */
+  .ab-skills div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
